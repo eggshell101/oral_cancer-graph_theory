@@ -1,0 +1,56 @@
+{
+ "edges": 65,
+ "pos": 35,
+ "neg": 30,
+ "isolated": [
+  "Aggregatibacter"
+ ],
+ "communities": [
+  [
+   "Haemophilus",
+   "Neisseria",
+   "Capnocytophaga",
+   "Porphyromonas",
+   "Veillonella",
+   "Lachnoanaerobaculum",
+   "Campylobacter"
+  ],
+  [
+   "Streptococcus",
+   "Gemella",
+   "Staphylococcus",
+   "Granulicatella",
+   "Enterococcus",
+   "Rothia",
+   "Bacillus"
+  ],
+  [
+   "Parvimonas",
+   "Peptostreptococcus",
+   "Dialister",
+   "Selenomonas"
+  ],
+  [
+   "Paenibacillus",
+   "Salmonella",
+   "Klebsiella",
+   "Escherichia"
+  ],
+  [
+   "Fusobacterium",
+   "Prevotella",
+   "Leptotrichia"
+  ],
+  [
+   "Blautia",
+   "Filifactor",
+   "Candidatus Saccharimonas"
+  ],
+  [
+   "Aggregatibacter"
+  ],
+  [
+   "Abiotrophia"
+  ]
+ ]
+}
